@@ -1,0 +1,49 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Streamlit Chatbot",
+			"type": "shell",
+			"command": "\"C:/Program Files/Python311/python.exe\"",
+			"args": [
+				"-m",
+				"streamlit",
+				"run",
+				"main.py"
+			],
+			"group": "build",
+			"isBackground": true,
+			"problemMatcher": [],
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "new"
+			}
+		},
+		{
+			"label": "Run CLI Chatbot",
+			"type": "shell",
+			"command": "\"C:/Program Files/Python311/python.exe\"",
+			"args": ["chatbot_cli.py"],
+			"group": "build",
+			"isBackground": false,
+			"problemMatcher": [],
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": true,
+				"panel": "new"
+			}
+		},
+		{
+			"label": "Install Dependencies",
+			"type": "shell",
+			"command": "\"C:/Program Files/Python311/python.exe\"",
+			"args": ["-m", "pip", "install", "-r", "requirements.txt"],
+			"group": "build",
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
